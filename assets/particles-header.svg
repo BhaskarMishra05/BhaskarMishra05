@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f1faee" />
+      <stop offset="100%" stop-color="#a8dadc" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d3557" />
+      <stop offset="55%" stop-color="#457b9d" />
+      <stop offset="100%" stop-color="#e63946" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="12" fill="url(#bgGrad)" stroke="#a8dadc" stroke-width="1.5" />
+  <rect x="0" y="214" width="1200" height="6" rx="3" fill="url(#accentBar)" />
+
+  
+  <g stroke="#457b9d" stroke-opacity="0.22" stroke-width="1.2">
+    <line x1="120" y1="45" x2="260" y2="110">
+      <animate attributeName="stroke-opacity" values="0.12;0.45;0.12" dur="4s" repeatCount="indefinite" />
+    </line>
+    <line x1="260" y1="110" x2="180" y2="175">
+      <animate attributeName="stroke-opacity" values="0.4;0.12;0.4" dur="5s" repeatCount="indefinite" />
+    </line>
+    <line x1="940" y1="50" x2="1070" y2="115">
+      <animate attributeName="stroke-opacity" values="0.15;0.5;0.15" dur="4.5s" repeatCount="indefinite" />
+    </line>
+    <line x1="1070" y1="115" x2="980" y2="175">
+      <animate attributeName="stroke-opacity" values="0.45;0.15;0.45" dur="3.8s" repeatCount="indefinite" />
+    </line>
+  </g>
+
+  
+  <circle cx="120" cy="45" r="5" fill="#1d3557">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 14,12; -6,20; 0,0" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="260" cy="110" r="7" fill="#457b9d" fill-opacity="0.85">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -16,-10; 8,-18; 0,0" dur="7.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="180" cy="175" r="4.5" fill="#e63946">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 18,-14; 4,8; 0,0" dur="5.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="340" cy="65" r="3.5" fill="#457b9d">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 10,18; -10,6; 0,0" dur="6.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="860" cy="70" r="4" fill="#1d3557">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -14,14; 6,22; 0,0" dur="6.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="940" cy="50" r="6" fill="#457b9d" fill-opacity="0.8">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 16,10; -8,18; 0,0" dur="7s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1070" cy="115" r="7.5" fill="#1d3557" fill-opacity="0.9">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -18,-12; 10,-6; 0,0" dur="5.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="175" r="5" fill="#e63946">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -12,-16; 12,-8; 0,0" dur="6.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1130" cy="60" r="4" fill="#457b9d">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -10,16; 6,24; 0,0" dur="5.5s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="600" y="96" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="3" fill="#1d3557">
+    BHASKAR MISHRA
+  </text>
+  <text x="600" y="134" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600" letter-spacing="1.5" fill="#457b9d">
+    DATA ANALYST  •  SQL &amp; PYTHON  •  KAGGLE NOTEBOOKS MASTER (#212)
+  </text>
+  <text x="600" y="170" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" fill="#1d3557" fill-opacity="0.78">
+    Turning high-volume raw data into verified patterns and clear decisions
+  </text>
+</svg>

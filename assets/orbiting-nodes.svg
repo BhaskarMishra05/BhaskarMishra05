@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140">
+  <rect width="400" height="140" rx="10" fill="#ffffff" stroke="#a8dadc" />
+  <circle cx="200" cy="70" r="42" fill="none" stroke="#a8dadc" stroke-dasharray="4 4" />
+  <circle cx="200" cy="70" r="10" fill="#1d3557" />
+  <g transform="translate(200,70)">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 70" to="360 200 70" dur="8s" repeatCount="indefinite" />
+    <circle cx="42" cy="0" r="6" fill="#457b9d" />
+  </g>
+  <g transform="translate(200,70)">
+    <animateTransform attributeName="transform" type="rotate" from="180 200 70" to="-180 200 70" dur="11s" repeatCount="indefinite" />
+    <circle cx="42" cy="0" r="5" fill="#e63946" />
+  </g>
+</svg>

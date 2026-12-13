@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 155" width="460" height="155">
+  <rect width="460" height="155" rx="10" fill="#ffffff" stroke="#a8dadc" />
+  <text x="20" y="24" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#1d3557">SIGNAL INTENSITY BY COHORT</text>
+
+  <rect x="55" y="45" width="36" height="72" rx="4" fill="#1d3557">
+    <animate attributeName="height" values="30;74;50;74" dur="3.8s" repeatCount="indefinite" />
+    <animate attributeName="y" values="87;43;67;43" dur="3.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="73" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1d3557">SQL</text>
+
+  <rect x="150" y="38" width="36" height="79" rx="4" fill="#457b9d">
+    <animate attributeName="height" values="65;40;80;40" dur="4.2s" repeatCount="indefinite" />
+    <animate attributeName="y" values="52;77;37;77" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <text x="168" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#457b9d">PYTHON</text>
+
+  <rect x="245" y="50" width="36" height="67" rx="4" fill="#a8dadc">
+    <animate attributeName="height" values="45;75;55;75" dur="3.5s" repeatCount="indefinite" />
+    <animate attributeName="y" values="72;42;62;42" dur="3.5s" repeatCount="indefinite" />
+  </rect>
+  <text x="263" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1d3557">TABLEAU</text>
+
+  <rect x="340" y="32" width="36" height="85" rx="4" fill="#e63946">
+    <animate attributeName="height" values="75;36;82;36" dur="4.0s" repeatCount="indefinite" />
+    <animate attributeName="y" values="42;81;35;81" dur="4.0s" repeatCount="indefinite" />
+  </rect>
+  <text x="358" y="134" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#e63946">RISK</text>
+</svg>

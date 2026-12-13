@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 135" width="540" height="135">
+  <rect width="540" height="135" rx="10" fill="#f1faee" stroke="#a8dadc" />
+  <text x="24" y="26" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#1d3557">REPEAT &amp; TREND TRAJECTORY</text>
+  <text x="516" y="26" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#e63946">59% REORDER</text>
+
+  <polyline fill="none" stroke="#1d3557" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="30,100 120,76 210,86 300,50 390,62 490,34" stroke-dasharray="600" stroke-dashoffset="600">
+    <animate attributeName="stroke-dashoffset" from="600" to="0" dur="3.4s" repeatCount="indefinite" />
+  </polyline>
+  <circle cx="490" cy="34" r="6" fill="#e63946">
+    <animate attributeName="r" values="4;8;4" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+</svg>

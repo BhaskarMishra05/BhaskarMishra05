@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 130" width="380" height="130">
+  <rect width="380" height="130" rx="10" fill="#ffffff" stroke="#a8dadc" />
+  <circle cx="75" cy="65" r="10" fill="none" stroke="#e63946" stroke-width="2.5">
+    <animate attributeName="r" values="8;42" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="75" cy="65" r="6" fill="#e63946" />
+
+  <text x="135" y="48" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" fill="#1d3557">ANOMALY MONITOR</text>
+  <text x="135" y="70" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#e63946">INTL 19.69% vs DOM 4.63%</text>
+  <text x="135" y="92" font-family="system-ui, sans-serif" font-size="12" fill="#457b9d">4.25x cross-border risk multiplier</text>
+</svg>

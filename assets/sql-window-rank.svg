@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 80" width="580" height="80">
+  <rect width="580" height="80" rx="10" fill="#ffffff" stroke="#a8dadc" />
+  <circle cx="24" cy="40" r="6" fill="#e63946">
+    <animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="42" y="46" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="600" fill="#1d3557">
+    DENSE_RANK() OVER (PARTITION BY cat ORDER BY rate DESC)
+  </text>
+  <rect x="546" y="30" width="9" height="20" fill="#457b9d">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
