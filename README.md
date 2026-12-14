@@ -1,11 +1,9 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:203a43,100:2c5364&height=200&section=header&text=Bhaskar%20Mishra&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Bhaskar Mishra banner" width="100%" />
+<img src="./assets/main_svg/banner.svg" alt="A black cat watching a flowing data network" width="100%" />
 
-<a href="https://github.com/BhaskarMishra05">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=58A6FF&center=true&vCenter=true&width=700&height=45&lines=Hi%2C+I'm+Bhaskar;Data+Analytics+%7C+Machine+Learning+%7C+Computer+Vision;Building+pipelines%2C+not+just+notebooks.;Kaggle+Notebooks+Master" alt="Typing animation" />
-</a>
+<img src="./assets/main_svg/tagline.svg" alt="Data Analytics, Machine Learning, Computer Vision. Building pipelines, not just notebooks." />
 
 <h4><i>B.Tech Computer Science student · India</i></h4>
 
@@ -14,9 +12,10 @@
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<!-- ===================== ABOUT ===================== -->
+<img src="./assets/main_svg/hdr-about.svg" alt="About me" width="100%" />
 
 I'm a Computer Science undergraduate who works mainly in **data analytics**: figuring out what data is actually saying, building the setup to work with it properly, and explaining the results clearly. I also build **machine learning** models and **computer vision** projects, and I structure them as proper pipelines instead of one-off notebooks.
 
@@ -27,9 +26,10 @@ I'm a Computer Science undergraduate who works mainly in **data analytics**: fig
 - 🏆 **Kaggle Notebooks Master**, Global Rank 212
 - 🎯 Looking for **data analyst** and **data science / machine learning** roles
 
----
+<br/>
 
-## 🚀 Explore My Work
+<!-- ===================== EXPLORE ===================== -->
+<img src="./assets/main_svg/hdr-explore.svg" alt="Explore my work" width="100%" />
 
 <div align="center">
 
@@ -38,90 +38,81 @@ I'm a Computer Science undergraduate who works mainly in **data analytics**: fig
 <br/>
 
 <a href="https://github.com/BhaskarMishra05/DATA_ANALYTICS_PORTFOLIO/blob/main/data_analytics_porfolio.md">
-  <img src="https://img.shields.io/badge/%F0%9F%93%8A%20%20DATA%20ANALYTICS%20PORTFOLIO-0f766e?style=for-the-badge&logo=tableau&logoColor=white" alt="Data Analytics Portfolio" height="48" />
+  <img src="./assets/main_svg/portfolio-analytics.svg" alt="Open the Data Analytics Portfolio" width="400" />
 </a>
-&nbsp;&nbsp;
 <a href="https://github.com/BhaskarMishra05/MACHINE_LEARNING_PORTFOLIO/blob/main/machine_learning_portfoli.md">
-  <img src="https://img.shields.io/badge/%F0%9F%A4%96%20%20MACHINE%20LEARNING%20PORTFOLIO-1e3a8a?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning Portfolio" height="48" />
+  <img src="./assets/main_svg/portfolio-ml.svg" alt="Open the Machine Learning Portfolio" width="400" />
 </a>
 
 <sub>Each portfolio has full project write-ups, tech stack, my approach, and links to the code.</sub>
 
 </div>
 
----
+<br/>
 
-## 🌐 Connect With Me
+<!-- ===================== CONNECT ===================== -->
+<img src="./assets/main_svg/hdr-connect.svg" alt="Connect with me" width="100%" />
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhaskar-mishra-026848221/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/bhaskarmishra44796)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhaskarmishra1590@gmail.com)
+<a href="https://www.linkedin.com/in/bhaskar-mishra-026848221/"><img src="./assets/main_svg/connect-linkedin.svg" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/bhaskarmishra44796"><img src="./assets/main_svg/connect-kaggle.svg" alt="Kaggle" /></a>
+<a href="mailto:bhaskarmishra1590@gmail.com"><img src="./assets/main_svg/connect-email.svg" alt="Email" /></a>
 
 </div>
 
----
+<br/>
 
-## 💻 What I Work With
+<!-- ===================== STACK ===================== -->
+<img src="./assets/main_svg/hdr-stack.svg" alt="What I work with" width="100%" />
 
 <div align="center">
 
 ### 🗄️ Programming & Databases
 <sub><i>SQL for querying and aggregating data (joins, CTEs, window functions). Python for cleaning, analysis and modeling.</i></sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres&theme=dark" alt="Python, MySQL, PostgreSQL" />
-</p>
+<br/>
+
+<img src="./assets/main_svg/tech/python.svg" alt="Python" width="150" />
+<img src="./assets/main_svg/tech/sql.svg" alt="SQL" width="150" />
+<img src="./assets/main_svg/tech/mysql.svg" alt="MySQL" width="150" />
+<img src="./assets/main_svg/tech/postgres.svg" alt="PostgreSQL" width="150" />
 
 ### 📊 Data Analysis & Visualization
 <sub><i>Exploratory analysis, KPI reporting, and dashboards that people can actually use.</i></sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas&theme=dark" alt="NumPy, Pandas" />
-</p>
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn" />
-  <img src="https://img.shields.io/badge/EDA-Exploratory%20Analysis-0f766e?style=flat-square" alt="EDA" />
-</p>
+<img src="./assets/main_svg/tech/numpy.svg" alt="NumPy" width="150" />
+<img src="./assets/main_svg/tech/pandas.svg" alt="Pandas" width="150" />
+<img src="./assets/main_svg/tech/tableau.svg" alt="Tableau" width="150" />
+<img src="./assets/main_svg/tech/powerbi.svg" alt="Power BI" width="150" />
+<img src="./assets/main_svg/tech/excel.svg" alt="Excel" width="150" />
+<img src="./assets/main_svg/tech/matplotlib.svg" alt="Matplotlib" width="150" />
+<img src="./assets/main_svg/tech/seaborn.svg" alt="Seaborn" width="150" />
 
-### 🤖 Machine Learning
-<sub><i>Classification models with ensemble methods, built as pipelines: ingestion, transformation, training, prediction.</i></sub>
+### 🤖 Machine Learning & 👁️ Computer Vision
+<sub><i>Classification models with ensemble methods, built as pipelines: ingestion, transformation, training, prediction. Object detection, lane detection and road scene classification (in progress).</i></sub>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn" />
-</p>
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/Ensemble%20Methods-Classification-8A2BE2?style=flat-square" alt="Ensemble Methods" />
-  <img src="https://img.shields.io/badge/ML%20Pipelines-Modular%20Code-1e3a8a?style=flat-square" alt="ML Pipelines" />
-  <img src="https://img.shields.io/badge/Feature%20Engineering-Preprocessing-0f766e?style=flat-square" alt="Feature Engineering" />
-</p>
-
-### 👁️ Computer Vision
-<sub><i>Object detection, lane detection and road scene classification (in progress).</i></sub>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-00FFFF?style=flat-square&logoColor=black" alt="YOLO" />
-</p>
+<img src="./assets/main_svg/tech/sklearn.svg" alt="Scikit-learn" width="150" />
+<img src="./assets/main_svg/tech/opencv.svg" alt="OpenCV" width="150" />
+<img src="./assets/main_svg/tech/yolo.svg" alt="YOLO" width="150" />
 
 ### ⚙️ Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-</p>
+
+<img src="./assets/main_svg/tech/git.svg" alt="Git" width="150" />
+<img src="./assets/main_svg/tech/github.svg" alt="GitHub" width="150" />
+<img src="./assets/main_svg/tech/vscode.svg" alt="VS Code" width="150" />
+<img src="./assets/main_svg/tech/jupyter.svg" alt="Jupyter" width="150" />
 
 </div>
 
----
+<br/>
 
-## 📁 Featured Projects
+<!-- ===================== PROJECTS ===================== -->
+<img src="./assets/main_svg/hdr-projects.svg" alt="Featured projects" width="100%" />
 
 ### 📊 Data Analytics
 
@@ -191,32 +182,23 @@ Computer vision project covering object detection, lane detection, and road scen
 </tr>
 </table>
 
----
+<br/>
 
-## 🏆 Kaggle & Certifications
-
-<div align="center">
-
-[![Kaggle](https://img.shields.io/badge/Notebooks%20Master-Global%20Rank%20212-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/bhaskarmishra44796)
-![Google](https://img.shields.io/badge/Google%20Data%20Analytics%20Specialization-4285F4?style=flat-square&logo=google&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle%20Cloud%20AI%20Foundations%20Associate%202025-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
+<!-- ===================== CERTS ===================== -->
+<img src="./assets/main_svg/hdr-certs.svg" alt="Kaggle and certifications" width="100%" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=BhaskarMishra05&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide_title=true" width="48%" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=BhaskarMishra05&theme=github-dark-blue&hide_border=true" width="48%" alt="GitHub streak" />
+<a href="https://www.kaggle.com/bhaskarmishra44796"><img src="./assets/main_svg/cert-kaggle.svg" alt="Kaggle Notebooks Master, Global Rank 212" /></a>
+<img src="./assets/main_svg/cert-google.svg" alt="Google Data Analytics Specialization" />
+<img src="./assets/main_svg/cert-oracle.svg" alt="Oracle Cloud Infrastructure 2025 AI Foundations Associate" />
 
 </div>
 
----
+<br/>
 
-## 🐍 Contribution Snake
+<!-- ===================== SNAKE ===================== -->
+<img src="./assets/main_svg/hdr-snake.svg" alt="Contribution snake" width="100%" />
 
 <div align="center">
 
@@ -226,14 +208,8 @@ Computer vision project covering object detection, lane detection, and road scen
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/BhaskarMishra05/BhaskarMishra05/output/github-snake-dark.svg" />
 </picture>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ⭐ *If you like something here, drop a star!* ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
 
 </div>
